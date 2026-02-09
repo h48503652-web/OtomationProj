@@ -1,0 +1,21 @@
+# קבצים של המערכת (IntelliJ)
+.idea/
+*.iml
+*.iws
+
+# קבצי בנייה של Maven (אנחנו לא רוצים אותם בגיט)
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# קבצים זמניים ודוחות
+*.log
+*.tmp
+BtlReport.html
+screenshots/
+test-output/
+
+# דרייברים (אם יש לך קבצי exe בתיקייה)
+*.exe
